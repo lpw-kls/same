@@ -1,0 +1,6 @@
+{
+  "name": "SAMS | ระบบบริหารจัดการการขอพระราชทานเครื่องราชอิสริยาภรณ์ระดับโรงเรียน",
+  "description": "School Award Management System (SAMS) ระบบบริหารจัดการทะเบียนบุคลากร ประวัติเครื่องราชอิสริยาภรณ์ การตรวจสอบคุณสมบัติ เอกสารประกอบ และหนังสือราชการสำหรับสถานศึกษา",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
